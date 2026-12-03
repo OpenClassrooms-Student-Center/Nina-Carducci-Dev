@@ -69,7 +69,11 @@ body {
 
 .picture img {
 	width: 100%;
+	height: auto;
+}
 
+.carousel-item img {
+	height: auto;
 }
 #about-me {
 	flex: 2
@@ -89,6 +93,10 @@ body {
 	width: 80%;
 	font-size: 14px;
 }
+#about-me .about-me__introduction {
+	width: 60%;
+	font-size: 1rem;
+}
 
 #gallery {
 	/*	min-height: 100vh; */
@@ -101,7 +109,7 @@ body {
 	justify-content: center;
 }
 .nav-pills .nav-link.active, .nav-pills .show > .nav-link {
-	color: #fff;
+	color: #000;
 	background-color: #BEB45A;
 	border-radius:0 ;
 }
@@ -215,6 +223,13 @@ body {
 	flex : 2;
 
 }
+.contact-info {
+	font-size: 14px;
+	margin-bottom: 1.5em;
+}
+.contact-info a {
+	color: #000;
+}
 form {
 	display: flex;
 	flex-direction: column;
@@ -255,7 +270,7 @@ input[type="submit"] {
 		margin-top: 0;
 		margin-bottom: 1em;
 	}
-	#about-me h6, #about-me p {
+	#about-me .about-me__introduction, #about-me p {
 		width: 100%;
 	}
 }
